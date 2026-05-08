@@ -1,0 +1,13 @@
+{
+  "licenses": [
+    {
+      "license_key": "SAT-ENS59T-DHDWAS-XX0FBY",
+      "owner": "Patel Demo",
+      "created_at_utc": "2026-05-08T15:04:06.501172+00:00",
+      "expires_at_utc": "2027-05-08T15:04:06.501172+00:00",
+      "status": "ACTIVE",
+      "max_devices": 2,
+      "devices": []
+    }
+  ]
+}

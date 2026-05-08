@@ -1,0 +1,25 @@
+# Local app only. If you see "not responding / internet" in the browser, the WebSocket to
+# localhost failed — try: close duplicate Streamlit windows, use http://localhost:8501,
+# pause OneDrive sync on this folder, or set fileWatcherType = "none" (below).
+
+[server]
+# Listen on all interfaces; browser still uses localhost / 127.0.0.1
+address = "0.0.0.0"
+port = 8501
+enableCORS = false
+enableXsrfProtection = false
+# OneDrive + Windows: default file watcher often causes reload loops / disconnects
+fileWatcherType = "none"
+# First-run email prompt blocks the server until Enter — disable for batch/launcher use
+showEmailPrompt = false
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#66bb6a"
+backgroundColor = "#fafafa"
+secondaryBackgroundColor = "#f0f4f0"
+textColor = "#1e1e1e"
+font = "sans serif"

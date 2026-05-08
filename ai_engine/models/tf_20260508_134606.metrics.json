@@ -1,0 +1,51 @@
+{
+  "rows_total": 87,
+  "rows_train": 69,
+  "rows_test": 18,
+  "accuracy": 0.3888888955116272,
+  "loss": 397.9993896484375,
+  "class_distribution": {
+    "HOLD": 36,
+    "BUY": 28,
+    "SELL": 23
+  },
+  "feature_count": 17,
+  "per_class": {
+    "SELL": {
+      "support": 0,
+      "accuracy": null
+    },
+    "HOLD": {
+      "support": 7,
+      "accuracy": 1.0
+    },
+    "BUY": {
+      "support": 11,
+      "accuracy": 0.0
+    }
+  },
+  "feature_columns": [
+    "spot",
+    "ce_vol_share",
+    "pe_vol_share",
+    "ce_oi_share",
+    "pe_oi_share",
+    "ce_iv_mean",
+    "pe_iv_mean",
+    "ce_delta_abs_mean",
+    "pe_delta_abs_mean",
+    "ce_gamma_abs_mean",
+    "pe_gamma_abs_mean",
+    "ce_theta_mean",
+    "pe_theta_mean",
+    "ce_vega_mean",
+    "pe_vega_mean",
+    "window_rows",
+    "pressure_diff"
+  ],
+  "label_map_inv": {
+    "0": "SELL",
+    "1": "HOLD",
+    "2": "BUY"
+  }
+}

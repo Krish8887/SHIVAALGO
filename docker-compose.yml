@@ -1,0 +1,20 @@
+version: "3.9"
+services:
+  quant-paper:
+    image: python:3.11-slim
+    container_name: quant-paper-executor
+    working_dir: /app
+    command: >
+      sh -c "pip install --no-cache-dir -r requirements.txt &&
+      python -m quant_platform.paper_executor"
+    volumes:
+      - ./:/app
+    environment:
+      - QP_LOOP_SECONDS=15
+      - QP_MAX_DAILY_LOSS_INR=5000
+      - QP_MAX_OPEN_POSITIONS=3
+      - QP_MAX_ORDERS_PER_DAY=20
+      - QP_ALLOW_NEW_ENTRIES=1
+      - QP_STRATEGY_SOURCE_EVENT=index_strategy_engine_card
+    restart: unless-stopped
+
