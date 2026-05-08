@@ -1,9 +1,11 @@
-Place your brand images here:
+Place your brand images here (defaults in software_brand.json):
 
-- logo.png      (shown in sidebar)
-- favicon.png   (browser tab icon)
+- brand_logo.png   (sidebar logo)
+- favicon.png      (browser tab icon)
 
-Both file names can be changed in `software_brand.json`:
-- `logo_path`
-- `favicon_path`
+You can change file names in software_brand.json:
+- logo_path
+- favicon_path
+
+The committed files are tiny placeholders — replace them with your final artwork before sharing.
 
