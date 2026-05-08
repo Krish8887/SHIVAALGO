@@ -28,3 +28,11 @@ Thumbs.db
 
 # Local/runtime outputs
 *.csv
+
+# Trained ML artifacts and portable tunnel binary (regenerate / download locally)
+ai_engine/models/*.keras
+ai_engine/models/*.joblib
+ai_engine/models/*.metrics.json
+ai_engine/models/retrain_manifest*.json
+ai_engine/models/features_*.csv
+tools/cloudflared.exe
