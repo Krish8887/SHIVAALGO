@@ -5,7 +5,7 @@
   "login_password": "1234",
   "logo_text": "MQS",
   "brand_color": "#2E86DE",
-  "logo_path": "C:/Users/patel/.cursor/projects/c-Users-patel-OneDrive-Desktop-Stock-screener/assets/c__Users_patel_AppData_Roaming_Cursor_User_workspaceStorage_cb61b3641c5bf872a8eb3d30823e9113_images_image-e4eb02b4-dbc4-4518-8e28-2b06b262ad9a.png",
+  "logo_path": "assets/brand_logo.png",
   "favicon_path": "assets/favicon.png",
   "require_license_approval": true,
   "license_store_path": "licenses/approved_licenses.json",
